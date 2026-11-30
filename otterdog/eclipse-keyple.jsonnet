@@ -299,7 +299,6 @@ orgs.newOrg('iot.keyple', 'eclipse-keyple') {
         "c-cpp"
       ],
       code_scanning_default_setup_enabled: true,
-      delete_branch_on_merge: true,
       dependabot_security_updates_enabled: true,
       description: "Eclipse Keyple™ Project: Calypso PKI extension lib for end users",
       has_projects: false,
