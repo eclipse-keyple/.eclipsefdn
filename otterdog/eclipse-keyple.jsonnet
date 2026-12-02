@@ -267,6 +267,12 @@ orgs.newOrg('iot.keyple', 'eclipse-keyple') {
       allow_rebase_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
+      code_scanning_default_languages+: [
+        "actions",
+        "java-kotlin"
+      ],
+      code_scanning_default_setup_enabled: true,
+      dependabot_security_updates_enabled: true,
       description: "Eclipse Keyple™ Project: Calypso PKI extension lib for end users",
       has_projects: false,
       has_wiki: false,
@@ -275,6 +281,29 @@ orgs.newOrg('iot.keyple', 'eclipse-keyple') {
       topics+: [
         "calypso",
         "java",
+        "keyple"
+      ],
+      private_vulnerability_reporting_enabled: true,
+      web_commit_signoff_required: false,
+      workflows+: {
+        default_workflow_permissions: "write",
+      },
+    },
+    orgs.newRepo('keyple-card-calypso-crypto-pki-cpp-lib') {
+      allow_merge_commit: false,
+      allow_rebase_merge: false,
+      allow_update_branch: false,
+      delete_branch_on_merge: true,
+      code_scanning_default_setup_enabled: true,
+      dependabot_security_updates_enabled: true,
+      description: "Eclipse Keyple™ Project: Calypso PKI extension lib for end users",
+      has_projects: false,
+      has_wiki: false,
+      homepage: "https://keyple.org/",
+      squash_merge_commit_title: "PR_TITLE",
+      topics+: [
+        "calypso",
+        "cpp",
         "keyple"
       ],
       private_vulnerability_reporting_enabled: true,
